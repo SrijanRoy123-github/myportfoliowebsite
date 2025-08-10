@@ -1,0 +1,57 @@
+*{
+    margin:0; /*univeral reset that applies to all elements in the page*/
+    padding:0;/*removes all margins and paddings-ensuring a clean slate for consistent design*/
+    box-sizing:border-box;/*makes width/height include padding and border*/
+}
+body{
+    font-family:Arial,sans-serif;/*Sets the main font;arial is the primary font, and sns  serif is the substitute*/
+    line-height:1.6;/* controls the vertical spacing between the lines*/
+}
+.navbar{
+    display:flex;/*Turns the navbar to a flex container*/
+    justify-content:space-between;/*spaces logo and links at opposite ends*/
+    align-items:center;/*verticallly centers logo and links*/
+    background:#222;/*dark background*/
+    padding: 1rem 2rem;/*top/bottom:1 rem,left right 2rem*/
+    color:white;/*text inside the navbar white*/
+}
+.nav-links{
+    list-style:none;/*Removes bullet points from the list*/
+    display:flex;/*puts links in a row*/
+}
+.nav-links li{
+    margin-left:20px;/*spaces out each link*/
+}
+.nav-links a{
+    color:white;/*White link text*/
+    text-decoration:none;/*removes underline*/
+    font-weight:bold;/*makes text bold*/
+}
+.nav-links a:hover{
+    color:#00ADB5;/*color of the text when we hover our mouse pointer above it*/
+}
+.hero{
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#00ADB5,#393E46);
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+.highlight{
+    color:yellow;
+}
+.btn{
+    background:#222;
+    color:white;
+    padding:10px 20px;
+    margin-top:20px;
+    text-decoration:none;
+    border-radius:5px;
+}
+.btn:hover{
+    background:#00ADB5;
+}
